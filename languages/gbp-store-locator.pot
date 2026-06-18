@@ -1,0 +1,633 @@
+# GBP Store Locator — translation template (source language: French).
+# Copyright (C) 2026 Alexandre ALAIMO
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: GBP Store Locator 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: gbp-store-locator build script\n"
+
+msgid "%1$s / 5 (%2$d avis)"
+msgstr ""
+
+msgid "%s aujourd'hui"
+msgstr ""
+
+msgid "(aujourd'hui)"
+msgstr ""
+
+msgid "(brouillon)"
+msgstr ""
+
+msgid "(marqueur actif)"
+msgstr ""
+
+msgid "(marqueur par défaut)"
+msgstr ""
+
+msgid "Accès refusé."
+msgstr ""
+
+msgid "Action non autorisée."
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Adresse, ville…"
+msgstr ""
+
+msgid "Affichage de la page"
+msgstr ""
+
+msgid "Afficher le store locator"
+msgstr ""
+
+msgid "Affiché lorsqu’un store est sélectionné. Collez une URL ou utilisez la médiathèque. Laissez vide pour la couleur « actif »."
+msgstr ""
+
+msgid "Ajouter un service"
+msgstr ""
+
+msgid "Ajouter un store"
+msgstr ""
+
+msgid "Ajoutez un store, collez son Place ID Google puis synchronisez : adresse, horaires et avis sont récupérés automatiquement."
+msgstr ""
+
+msgid "Aucun %s trouvé dans ce rayon."
+msgstr ""
+
+msgid "Aucun store associé à votre compte."
+msgstr ""
+
+msgid "Aucun store créé. %s."
+msgstr ""
+
+msgid "Aucun store dans la corbeille"
+msgstr ""
+
+msgid "Aucun store trouvé"
+msgstr ""
+
+msgid "Avis Google"
+msgstr ""
+
+msgid "Bienvenue"
+msgstr ""
+
+msgid "Bienvenue dans GBP Store Locator"
+msgstr ""
+
+msgid "Boutons contact (tél, site, itinéraire)"
+msgstr ""
+
+msgid "Centre de carte par défaut"
+msgstr ""
+
+msgid "Ces valeurs s’appliquent à la page individuelle du store. Surchargeable par attribut dans %s."
+msgstr ""
+
+msgid "Chargement…"
+msgstr ""
+
+msgid "Choisir un marqueur"
+msgstr ""
+
+msgid "Clé Google Maps API — %s"
+msgstr ""
+
+msgid "Code de langue pour les réponses Places API. Ex : fr, en, de."
+msgstr ""
+
+msgid "Code postal"
+msgstr ""
+
+msgid "Collez le shortcode %s dans n’importe quelle page pour afficher la carte et la recherche."
+msgstr ""
+
+msgid "Compact — 1 colonne centrée"
+msgstr ""
+
+msgid "Configurer les clés Google Maps"
+msgstr ""
+
+msgid "Contenu éditeur (blocs Gutenberg, page builder)"
+msgstr ""
+
+msgid "Coordonnées GPS du centre par défaut de la carte (défaut : centre de la France)."
+msgstr ""
+
+msgid "Couleur du marqueur"
+msgstr ""
+
+msgid "Couleur du marqueur actif"
+msgstr ""
+
+msgid "Couleur du marqueur par défaut (ignorée si une image personnalisée est définie)."
+msgstr ""
+
+msgid "Couleur du marqueur quand un store est sélectionné sur la carte ou la liste."
+msgstr ""
+
+msgid "Créer un Map ID : Google Cloud Console → Google Maps Platform → Map management → Create Map ID (type : JavaScript, Raster)."
+msgstr ""
+
+msgid "Créer un store"
+msgstr ""
+
+msgid "Créer votre premier store"
+msgstr ""
+
+msgid "Dernière sync"
+msgstr ""
+
+msgid "Dimanche"
+msgstr ""
+
+msgid "Dimensions d’affichage du marqueur sur la carte (défaut : 36 × 46 px)."
+msgstr ""
+
+msgid "Doit correspondre à l’une des valeurs ci-dessous."
+msgstr ""
+
+msgid "Défaut — sidebar + contenu principal"
+msgstr ""
+
+msgid "Définissez le nom de l’entité (magasin, agence, restaurant…) et l’aspect des marqueurs de la carte."
+msgstr ""
+
+msgid "Désinstallation"
+msgstr ""
+
+msgid "En attente"
+msgstr ""
+
+msgid "En développement, %s fonctionne mais affiche un filigrane."
+msgstr ""
+
+msgid "Enregistrer"
+msgstr ""
+
+msgid "Entité"
+msgstr ""
+
+msgid "Entrez un Place ID."
+msgstr ""
+
+msgid "Erreur"
+msgstr ""
+
+msgid "Erreur lors de la synchronisation."
+msgstr ""
+
+msgid "Erreur réseau."
+msgstr ""
+
+msgid "Exemple : %s — triées et dédoublonnées automatiquement."
+msgstr ""
+
+msgid "Exemples : agence / agences, restaurant / restaurants, hôtel / hôtels."
+msgstr ""
+
+msgid "Exposée dans le HTML (script %1$s et URLs de photos). Activer aussi %2$s pour l’autocomplétion."
+msgstr ""
+
+msgid "Fait"
+msgstr ""
+
+msgid "Fermé"
+msgstr ""
+
+msgid "GBP Store"
+msgstr ""
+
+msgid "GBP Store Locator"
+msgstr ""
+
+msgid "GBP Store Locator — Paramètres"
+msgstr ""
+
+msgid "GBP Store Locator — Style"
+msgstr ""
+
+msgid "GBP Store Locator — Synchronisation"
+msgstr ""
+
+msgid "Google Business Profile"
+msgstr ""
+
+msgid "Géolocalisation non supportée par votre navigateur."
+msgstr ""
+
+msgid "Hauteur :"
+msgstr ""
+
+msgid "Horaires d’ouverture"
+msgstr ""
+
+msgid "ID de post ou Place ID manquant."
+msgstr ""
+
+msgid "Identifiant libre, %s avec Google. Utile pour distinguer deux stores portant le même nom sur leur fiche."
+msgstr ""
+
+msgid "Image personnalisée"
+msgstr ""
+
+msgid "Informations contact"
+msgstr ""
+
+msgid "Invalide"
+msgstr ""
+
+msgid "Itinéraire"
+msgstr ""
+
+msgid "Jeudi"
+msgstr ""
+
+msgid "La médiathèque WordPress n’est pas disponible sur cette page."
+msgstr ""
+
+msgid "Laissez vide pour réutiliser la clé serveur ci-dessus (déconseillé en production)."
+msgstr ""
+
+msgid "Lancez une recherche ou utilisez votre position pour trouver un magasin près de vous."
+msgstr ""
+
+msgid "Langue de l’API"
+msgstr ""
+
+msgid "Largeur :"
+msgstr ""
+
+msgid "Latitude"
+msgstr ""
+
+msgid "Latitude / Longitude"
+msgstr ""
+
+msgid "Layout"
+msgstr ""
+
+msgid "Localisation"
+msgstr ""
+
+msgid "Localisation GPS"
+msgstr ""
+
+msgid "Longitude"
+msgstr ""
+
+msgid "Lundi"
+msgstr ""
+
+msgid "Map ID"
+msgstr ""
+
+msgid "Mardi"
+msgstr ""
+
+msgid "Marqueurs"
+msgstr ""
+
+msgid "Me localiser"
+msgstr ""
+
+msgid "Merci d’avoir installé le plugin ! Suivez ces quelques étapes pour mettre en ligne votre annuaire de points de vente synchronisé avec Google Business Profile."
+msgstr ""
+
+msgid "Mercredi"
+msgstr ""
+
+msgid "Mes stores"
+msgstr ""
+
+msgid "Mini-carte"
+msgstr ""
+
+msgid "Modifier"
+msgstr ""
+
+msgid "Modifier le store"
+msgstr ""
+
+msgid "Médiathèque"
+msgstr ""
+
+msgid "Nom de l’entité"
+msgstr ""
+
+msgid "Non configuré"
+msgstr ""
+
+msgid "Non programmé"
+msgstr ""
+
+msgid "Note Google"
+msgstr ""
+
+msgid "Nouveau service"
+msgstr ""
+
+msgid "Nouveau store"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "Ouvert"
+msgstr ""
+
+msgid "Ouvert maintenant"
+msgstr ""
+
+msgid "Ouvrir le Style"
+msgstr ""
+
+msgid "Ouvrir les paramètres"
+msgstr ""
+
+msgid "Page contenant le shortcode %s."
+msgstr ""
+
+msgid "Page tableau de bord manager"
+msgstr ""
+
+msgid "Par défaut (décoché), les données sont conservées — comportement WordPress standard."
+msgstr ""
+
+msgid "Paramètres"
+msgstr ""
+
+msgid "Pays (ISO)"
+msgstr ""
+
+msgid "Personnaliser l’apparence"
+msgstr ""
+
+msgid "Photo / image mise en avant"
+msgstr ""
+
+msgid "Place ID"
+msgstr ""
+
+msgid "Place ID Google"
+msgstr ""
+
+msgid "Place ID invalide ou clé API incorrecte."
+msgstr ""
+
+msgid "Place ID non configuré"
+msgstr ""
+
+msgid "Place ID vide."
+msgstr ""
+
+msgid "Places API inaccessible ou Place ID invalide."
+msgstr ""
+
+msgid "Pleine largeur — hero + grille"
+msgstr ""
+
+msgid "Pluriel"
+msgstr ""
+
+msgid "Prochaine synchronisation automatique : %s"
+msgstr ""
+
+msgid "Rayon"
+msgstr ""
+
+msgid "Rayon de recherche par défaut (km)"
+msgstr ""
+
+msgid "Rechercher un store"
+msgstr ""
+
+msgid "Rempli automatiquement par la synchronisation."
+msgstr ""
+
+msgid "Renseignez vos clés API (serveur et navigateur) et le Map ID pour activer la carte et la synchronisation."
+msgstr ""
+
+msgid "Requis pour les marqueurs %s."
+msgstr ""
+
+msgid "Rue"
+msgstr ""
+
+msgid "Référence"
+msgstr ""
+
+msgid "Référence interne"
+msgstr ""
+
+msgid "SVG ou PNG (fond transparent recommandé). Collez une URL ou utilisez la médiathèque. Laissez vide pour le marqueur SVG coloré."
+msgstr ""
+
+msgid "Samedi"
+msgstr ""
+
+msgid "Sections visibles"
+msgstr ""
+
+msgid "Service"
+msgstr ""
+
+msgid "Services"
+msgstr ""
+
+msgid "Singulier"
+msgstr ""
+
+msgid "Site web"
+msgstr ""
+
+msgid "Statut"
+msgstr ""
+
+msgid "Statut synchronisation"
+msgstr ""
+
+msgid "Store"
+msgstr ""
+
+msgid "Store introuvable."
+msgstr ""
+
+msgid "Stores"
+msgstr ""
+
+msgid "Style"
+msgstr ""
+
+msgid "Succès"
+msgstr ""
+
+msgid "Supprimer"
+msgstr ""
+
+msgid "Supprimer toutes les données lors de la désinstallation du plugin"
+msgstr ""
+
+msgid "Surchargeable via %1$s ou en créant %2$s dans le thème."
+msgstr ""
+
+msgid "Sync"
+msgstr ""
+
+msgid "Synchronisation"
+msgstr ""
+
+msgid "Synchronisation effectuée."
+msgstr ""
+
+msgid "Synchronisation terminée."
+msgstr ""
+
+msgid "Synchronisation…"
+msgstr ""
+
+msgid "Synchroniser"
+msgstr ""
+
+msgid "Synchroniser depuis Google Business Profile"
+msgstr ""
+
+msgid "Synchronisez les informations de vos stores depuis Google Business Profile (Places API)."
+msgstr ""
+
+msgid "Synchronisé avec succès !"
+msgstr ""
+
+msgid "Synchronisé le %s"
+msgstr ""
+
+msgid "Tags de services"
+msgstr ""
+
+msgid "Taille du marqueur"
+msgstr ""
+
+msgid "Tous"
+msgstr ""
+
+msgid "Trouvez votre Place ID sur %s ou dans l’URL de votre fiche Google Maps."
+msgstr ""
+
+msgid "Téléphone"
+msgstr ""
+
+msgid "Utiliser cette image"
+msgstr ""
+
+msgid "Utilisé dans les messages du store locator (« 3 agences trouvées », « Aucun restaurant trouvé… »)."
+msgstr ""
+
+msgid "Utilisée pour les appels serveur (%1$s, %2$s)."
+msgstr ""
+
+msgid "Valeurs de rayon disponibles"
+msgstr ""
+
+msgid "Valeurs entières en km, séparées par des virgules."
+msgstr ""
+
+msgid "Valide :"
+msgstr ""
+
+msgid "Valider"
+msgstr ""
+
+msgid "Vendredi"
+msgstr ""
+
+msgid "Ville"
+msgstr ""
+
+msgid "Visiter le site"
+msgstr ""
+
+msgid "Voir la fiche"
+msgstr ""
+
+msgid "Voir le store"
+msgstr ""
+
+msgid "Voir tous les %d avis →"
+msgstr ""
+
+msgid "Voir →"
+msgstr ""
+
+msgid "Vous devez être %s pour accéder à cet espace."
+msgstr ""
+
+msgid "Vous pouvez revenir à tout moment à la %s pour gérer vos points de vente."
+msgstr ""
+
+msgid "Vérification…"
+msgstr ""
+
+msgid "Zoom par défaut"
+msgstr ""
+
+msgid "avis"
+msgstr ""
+
+msgid "connecté"
+msgstr ""
+
+msgid "ex : MAG-001, Paris-Centre…"
+msgstr ""
+
+msgid "https://… ou choisir via la médiathèque"
+msgstr ""
+
+msgid "km"
+msgstr ""
+
+msgid "liste des stores"
+msgstr ""
+
+msgid "navigateur"
+msgstr ""
+
+msgid "non synchronisé"
+msgstr ""
+
+msgid "serveur"
+msgstr ""
+
+msgid "{count} {entity} trouvé"
+msgstr ""
+
+msgid "{count} {entity} trouvés"
+msgstr ""
+
+msgid "— Sélectionner —"
+msgstr ""
+
+msgid "▶ Synchroniser tous les stores maintenant"
+msgstr ""
+
+msgid "⚠️ Les appels serveur PHP ne peuvent pas envoyer de Referer : restreindre cette clé par adresse IP du serveur. Cette clé n’est jamais exposée côté navigateur."
+msgstr ""
+
+msgid "⚠️ Si cette case est cochée, la suppression du plugin effacera définitivement tous les stores, leurs meta et les réglages. Action irréversible."
+msgstr ""
+
+msgid "🔒 Restreindre cette clé par referrer HTTP (votre domaine) pour éviter tout détournement."
+msgstr ""
+
+msgid "%d avis"
+msgid_plural "%d avis"
+msgstr[0] ""
+msgstr[1] ""

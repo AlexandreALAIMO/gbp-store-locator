@@ -1,0 +1,631 @@
+# GBP Store Locator — es_ES translation.
+msgid ""
+msgstr ""
+"Project-Id-Version: GBP Store Locator 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: gbp-store-locator build script\n"
+
+msgid "%1$s / 5 (%2$d avis)"
+msgstr "%1$s / 5 (%2$d reseñas)"
+
+msgid "%s aujourd'hui"
+msgstr "%s hoy"
+
+msgid "(aujourd'hui)"
+msgstr "(hoy)"
+
+msgid "(brouillon)"
+msgstr "(borrador)"
+
+msgid "(marqueur actif)"
+msgstr "(marcador activo)"
+
+msgid "(marqueur par défaut)"
+msgstr "(marcador por defecto)"
+
+msgid "Accès refusé."
+msgstr "Acceso denegado."
+
+msgid "Action non autorisée."
+msgstr "Acción no autorizada."
+
+msgid "Actions"
+msgstr "Acciones"
+
+msgid "Adresse, ville…"
+msgstr "Dirección, ciudad…"
+
+msgid "Affichage de la page"
+msgstr "Visualización de la página"
+
+msgid "Afficher le store locator"
+msgstr "Mostrar el localizador de tiendas"
+
+msgid "Affiché lorsqu’un store est sélectionné. Collez une URL ou utilisez la médiathèque. Laissez vide pour la couleur « actif »."
+msgstr "Se muestra cuando se selecciona una tienda. Pega una URL o usa la biblioteca multimedia. Déjalo vacío para el color «activo»."
+
+msgid "Ajouter un service"
+msgstr "Añadir un servicio"
+
+msgid "Ajouter un store"
+msgstr "Añadir una tienda"
+
+msgid "Ajoutez un store, collez son Place ID Google puis synchronisez : adresse, horaires et avis sont récupérés automatiquement."
+msgstr "Añade una tienda, pega su Place ID de Google y sincroniza: la dirección, los horarios y las reseñas se obtienen automáticamente."
+
+msgid "Aucun %s trouvé dans ce rayon."
+msgstr "No se encontró ningún %s en este radio."
+
+msgid "Aucun store associé à votre compte."
+msgstr "No hay ninguna tienda asociada a tu cuenta."
+
+msgid "Aucun store créé. %s."
+msgstr "Aún no se ha creado ninguna tienda. %s."
+
+msgid "Aucun store dans la corbeille"
+msgstr "No hay ninguna tienda en la papelera"
+
+msgid "Aucun store trouvé"
+msgstr "No se encontró ninguna tienda"
+
+msgid "Avis Google"
+msgstr "Reseñas de Google"
+
+msgid "Bienvenue"
+msgstr "Bienvenido"
+
+msgid "Bienvenue dans GBP Store Locator"
+msgstr "Bienvenido a GBP Store Locator"
+
+msgid "Boutons contact (tél, site, itinéraire)"
+msgstr "Botones de contacto (tel., web, cómo llegar)"
+
+msgid "Centre de carte par défaut"
+msgstr "Centro del mapa por defecto"
+
+msgid "Ces valeurs s’appliquent à la page individuelle du store. Surchargeable par attribut dans %s."
+msgstr "Estos valores se aplican a la página individual de la tienda. Se puede sobrescribir por atributo en %s."
+
+msgid "Chargement…"
+msgstr "Cargando…"
+
+msgid "Choisir un marqueur"
+msgstr "Elegir un marcador"
+
+msgid "Clé Google Maps API — %s"
+msgstr "Clave de la API de Google Maps — %s"
+
+msgid "Code de langue pour les réponses Places API. Ex : fr, en, de."
+msgstr "Código de idioma para las respuestas de la Places API. Ej.: fr, en, de."
+
+msgid "Code postal"
+msgstr "Código postal"
+
+msgid "Collez le shortcode %s dans n’importe quelle page pour afficher la carte et la recherche."
+msgstr "Pega el shortcode %s en cualquier página para mostrar el mapa y la búsqueda."
+
+msgid "Compact — 1 colonne centrée"
+msgstr "Compacto — 1 columna centrada"
+
+msgid "Configurer les clés Google Maps"
+msgstr "Configurar las claves de Google Maps"
+
+msgid "Contenu éditeur (blocs Gutenberg, page builder)"
+msgstr "Contenido del editor (bloques de Gutenberg, page builder)"
+
+msgid "Coordonnées GPS du centre par défaut de la carte (défaut : centre de la France)."
+msgstr "Coordenadas GPS del centro por defecto del mapa (por defecto: centro de Francia)."
+
+msgid "Couleur du marqueur"
+msgstr "Color del marcador"
+
+msgid "Couleur du marqueur actif"
+msgstr "Color del marcador activo"
+
+msgid "Couleur du marqueur par défaut (ignorée si une image personnalisée est définie)."
+msgstr "Color del marcador por defecto (se ignora si se define una imagen personalizada)."
+
+msgid "Couleur du marqueur quand un store est sélectionné sur la carte ou la liste."
+msgstr "Color del marcador cuando se selecciona una tienda en el mapa o la lista."
+
+msgid "Créer un Map ID : Google Cloud Console → Google Maps Platform → Map management → Create Map ID (type : JavaScript, Raster)."
+msgstr "Crear un Map ID: Google Cloud Console → Google Maps Platform → Map management → Create Map ID (tipo: JavaScript, Raster)."
+
+msgid "Créer un store"
+msgstr "Crear una tienda"
+
+msgid "Créer votre premier store"
+msgstr "Crea tu primera tienda"
+
+msgid "Dernière sync"
+msgstr "Última sinc."
+
+msgid "Dimanche"
+msgstr "Domingo"
+
+msgid "Dimensions d’affichage du marqueur sur la carte (défaut : 36 × 46 px)."
+msgstr "Tamaño de visualización del marcador en el mapa (por defecto: 36 × 46 px)."
+
+msgid "Doit correspondre à l’une des valeurs ci-dessous."
+msgstr "Debe coincidir con uno de los valores siguientes."
+
+msgid "Défaut — sidebar + contenu principal"
+msgstr "Por defecto — barra lateral + contenido principal"
+
+msgid "Définissez le nom de l’entité (magasin, agence, restaurant…) et l’aspect des marqueurs de la carte."
+msgstr "Define el nombre de la entidad (tienda, agencia, restaurante…) y el aspecto de los marcadores del mapa."
+
+msgid "Désinstallation"
+msgstr "Desinstalación"
+
+msgid "En attente"
+msgstr "Pendiente"
+
+msgid "En développement, %s fonctionne mais affiche un filigrane."
+msgstr "En desarrollo, %s funciona pero muestra una marca de agua."
+
+msgid "Enregistrer"
+msgstr "Guardar"
+
+msgid "Entité"
+msgstr "Entidad"
+
+msgid "Entrez un Place ID."
+msgstr "Introduce un Place ID."
+
+msgid "Erreur"
+msgstr "Error"
+
+msgid "Erreur lors de la synchronisation."
+msgstr "Error durante la sincronización."
+
+msgid "Erreur réseau."
+msgstr "Error de red."
+
+msgid "Exemple : %s — triées et dédoublonnées automatiquement."
+msgstr "Ejemplo: %s — ordenadas y sin duplicados automáticamente."
+
+msgid "Exemples : agence / agences, restaurant / restaurants, hôtel / hôtels."
+msgstr "Ejemplos: agencia / agencias, restaurante / restaurantes, hotel / hoteles."
+
+msgid "Exposée dans le HTML (script %1$s et URLs de photos). Activer aussi %2$s pour l’autocomplétion."
+msgstr "Expuesta en el HTML (script %1$s y URLs de fotos). Activa también %2$s para el autocompletado."
+
+msgid "Fait"
+msgstr "Hecho"
+
+msgid "Fermé"
+msgstr "Cerrado"
+
+msgid "GBP Store"
+msgstr "GBP Store"
+
+msgid "GBP Store Locator"
+msgstr "GBP Store Locator"
+
+msgid "GBP Store Locator — Paramètres"
+msgstr "GBP Store Locator — Ajustes"
+
+msgid "GBP Store Locator — Style"
+msgstr "GBP Store Locator — Estilo"
+
+msgid "GBP Store Locator — Synchronisation"
+msgstr "GBP Store Locator — Sincronización"
+
+msgid "Google Business Profile"
+msgstr "Google Business Profile"
+
+msgid "Géolocalisation non supportée par votre navigateur."
+msgstr "Tu navegador no admite la geolocalización."
+
+msgid "Hauteur :"
+msgstr "Altura:"
+
+msgid "Horaires d’ouverture"
+msgstr "Horario de apertura"
+
+msgid "ID de post ou Place ID manquant."
+msgstr "Falta el ID de la entrada o el Place ID."
+
+msgid "Identifiant libre, %s avec Google. Utile pour distinguer deux stores portant le même nom sur leur fiche."
+msgstr "Identificador libre, %s con Google. Útil para distinguir dos tiendas con el mismo nombre en su ficha."
+
+msgid "Image personnalisée"
+msgstr "Imagen personalizada"
+
+msgid "Informations contact"
+msgstr "Información de contacto"
+
+msgid "Invalide"
+msgstr "No válido"
+
+msgid "Itinéraire"
+msgstr "Cómo llegar"
+
+msgid "Jeudi"
+msgstr "Jueves"
+
+msgid "La médiathèque WordPress n’est pas disponible sur cette page."
+msgstr "La biblioteca multimedia de WordPress no está disponible en esta página."
+
+msgid "Laissez vide pour réutiliser la clé serveur ci-dessus (déconseillé en production)."
+msgstr "Déjalo vacío para reutilizar la clave del servidor de arriba (no recomendado en producción)."
+
+msgid "Lancez une recherche ou utilisez votre position pour trouver un magasin près de vous."
+msgstr "Busca o usa tu ubicación para encontrar una tienda cerca de ti."
+
+msgid "Langue de l’API"
+msgstr "Idioma de la API"
+
+msgid "Largeur :"
+msgstr "Anchura:"
+
+msgid "Latitude"
+msgstr "Latitud"
+
+msgid "Latitude / Longitude"
+msgstr "Latitud / Longitud"
+
+msgid "Layout"
+msgstr "Diseño"
+
+msgid "Localisation"
+msgstr "Ubicación"
+
+msgid "Localisation GPS"
+msgstr "Ubicación GPS"
+
+msgid "Longitude"
+msgstr "Longitud"
+
+msgid "Lundi"
+msgstr "Lunes"
+
+msgid "Map ID"
+msgstr "Map ID"
+
+msgid "Mardi"
+msgstr "Martes"
+
+msgid "Marqueurs"
+msgstr "Marcadores"
+
+msgid "Me localiser"
+msgstr "Localizarme"
+
+msgid "Merci d’avoir installé le plugin ! Suivez ces quelques étapes pour mettre en ligne votre annuaire de points de vente synchronisé avec Google Business Profile."
+msgstr "¡Gracias por instalar el plugin! Sigue estos pocos pasos para publicar tu directorio de puntos de venta sincronizado con Google Business Profile."
+
+msgid "Mercredi"
+msgstr "Miércoles"
+
+msgid "Mes stores"
+msgstr "Mis tiendas"
+
+msgid "Mini-carte"
+msgstr "Minimapa"
+
+msgid "Modifier"
+msgstr "Editar"
+
+msgid "Modifier le store"
+msgstr "Editar tienda"
+
+msgid "Médiathèque"
+msgstr "Biblioteca multimedia"
+
+msgid "Nom de l’entité"
+msgstr "Nombre de la entidad"
+
+msgid "Non configuré"
+msgstr "Sin configurar"
+
+msgid "Non programmé"
+msgstr "No programado"
+
+msgid "Note Google"
+msgstr "Valoración de Google"
+
+msgid "Nouveau service"
+msgstr "Nuevo servicio"
+
+msgid "Nouveau store"
+msgstr "Nueva tienda"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Ouvert"
+msgstr "Abierto"
+
+msgid "Ouvert maintenant"
+msgstr "Abierto ahora"
+
+msgid "Ouvrir le Style"
+msgstr "Abrir Estilo"
+
+msgid "Ouvrir les paramètres"
+msgstr "Abrir los ajustes"
+
+msgid "Page contenant le shortcode %s."
+msgstr "Página que contiene el shortcode %s."
+
+msgid "Page tableau de bord manager"
+msgstr "Página del panel del gestor"
+
+msgid "Par défaut (décoché), les données sont conservées — comportement WordPress standard."
+msgstr "Por defecto (sin marcar), los datos se conservan — comportamiento estándar de WordPress."
+
+msgid "Paramètres"
+msgstr "Ajustes"
+
+msgid "Pays (ISO)"
+msgstr "País (ISO)"
+
+msgid "Personnaliser l’apparence"
+msgstr "Personalizar la apariencia"
+
+msgid "Photo / image mise en avant"
+msgstr "Foto / imagen destacada"
+
+msgid "Place ID"
+msgstr "Place ID"
+
+msgid "Place ID Google"
+msgstr "Place ID de Google"
+
+msgid "Place ID invalide ou clé API incorrecte."
+msgstr "Place ID no válido o clave de API incorrecta."
+
+msgid "Place ID non configuré"
+msgstr "Place ID sin configurar"
+
+msgid "Place ID vide."
+msgstr "Place ID vacío."
+
+msgid "Places API inaccessible ou Place ID invalide."
+msgstr "Places API inaccesible o Place ID no válido."
+
+msgid "Pleine largeur — hero + grille"
+msgstr "Ancho completo — hero + cuadrícula"
+
+msgid "Pluriel"
+msgstr "Plural"
+
+msgid "Prochaine synchronisation automatique : %s"
+msgstr "Próxima sincronización automática: %s"
+
+msgid "Rayon"
+msgstr "Radio"
+
+msgid "Rayon de recherche par défaut (km)"
+msgstr "Radio de búsqueda por defecto (km)"
+
+msgid "Rechercher un store"
+msgstr "Buscar una tienda"
+
+msgid "Rempli automatiquement par la synchronisation."
+msgstr "Se rellena automáticamente con la sincronización."
+
+msgid "Renseignez vos clés API (serveur et navigateur) et le Map ID pour activer la carte et la synchronisation."
+msgstr "Introduce tus claves API (servidor y navegador) y el Map ID para activar el mapa y la sincronización."
+
+msgid "Requis pour les marqueurs %s."
+msgstr "Necesario para los marcadores %s."
+
+msgid "Rue"
+msgstr "Calle"
+
+msgid "Référence"
+msgstr "Referencia"
+
+msgid "Référence interne"
+msgstr "Referencia interna"
+
+msgid "SVG ou PNG (fond transparent recommandé). Collez une URL ou utilisez la médiathèque. Laissez vide pour le marqueur SVG coloré."
+msgstr "SVG o PNG (se recomienda fondo transparente). Pega una URL o usa la biblioteca multimedia. Déjalo vacío para el marcador SVG de color."
+
+msgid "Samedi"
+msgstr "Sábado"
+
+msgid "Sections visibles"
+msgstr "Secciones visibles"
+
+msgid "Service"
+msgstr "Servicio"
+
+msgid "Services"
+msgstr "Servicios"
+
+msgid "Singulier"
+msgstr "Singular"
+
+msgid "Site web"
+msgstr "Sitio web"
+
+msgid "Statut"
+msgstr "Estado"
+
+msgid "Statut synchronisation"
+msgstr "Estado de la sincronización"
+
+msgid "Store"
+msgstr "Tienda"
+
+msgid "Store introuvable."
+msgstr "Tienda no encontrada."
+
+msgid "Stores"
+msgstr "Tiendas"
+
+msgid "Style"
+msgstr "Estilo"
+
+msgid "Succès"
+msgstr "Éxito"
+
+msgid "Supprimer"
+msgstr "Eliminar"
+
+msgid "Supprimer toutes les données lors de la désinstallation du plugin"
+msgstr "Eliminar todos los datos al desinstalar el plugin"
+
+msgid "Surchargeable via %1$s ou en créant %2$s dans le thème."
+msgstr "Se puede sobrescribir mediante %1$s o creando %2$s en el tema."
+
+msgid "Sync"
+msgstr "Sinc."
+
+msgid "Synchronisation"
+msgstr "Sincronización"
+
+msgid "Synchronisation effectuée."
+msgstr "Sincronización realizada."
+
+msgid "Synchronisation terminée."
+msgstr "Sincronización finalizada."
+
+msgid "Synchronisation…"
+msgstr "Sincronizando…"
+
+msgid "Synchroniser"
+msgstr "Sincronizar"
+
+msgid "Synchroniser depuis Google Business Profile"
+msgstr "Sincronizar desde Google Business Profile"
+
+msgid "Synchronisez les informations de vos stores depuis Google Business Profile (Places API)."
+msgstr "Sincroniza la información de tus tiendas desde Google Business Profile (Places API)."
+
+msgid "Synchronisé avec succès !"
+msgstr "¡Sincronizado correctamente!"
+
+msgid "Synchronisé le %s"
+msgstr "Sincronizado el %s"
+
+msgid "Tags de services"
+msgstr "Etiquetas de servicios"
+
+msgid "Taille du marqueur"
+msgstr "Tamaño del marcador"
+
+msgid "Tous"
+msgstr "Todos"
+
+msgid "Trouvez votre Place ID sur %s ou dans l’URL de votre fiche Google Maps."
+msgstr "Encuentra tu Place ID en %s o en la URL de tu ficha de Google Maps."
+
+msgid "Téléphone"
+msgstr "Teléfono"
+
+msgid "Utiliser cette image"
+msgstr "Usar esta imagen"
+
+msgid "Utilisé dans les messages du store locator (« 3 agences trouvées », « Aucun restaurant trouvé… »)."
+msgstr "Se usa en los mensajes del localizador de tiendas («3 agencias encontradas», «No se encontró ningún restaurante…»)."
+
+msgid "Utilisée pour les appels serveur (%1$s, %2$s)."
+msgstr "Se usa para las llamadas del servidor (%1$s, %2$s)."
+
+msgid "Valeurs de rayon disponibles"
+msgstr "Valores de radio disponibles"
+
+msgid "Valeurs entières en km, séparées par des virgules."
+msgstr "Valores enteros en km, separados por comas."
+
+msgid "Valide :"
+msgstr "Válido:"
+
+msgid "Valider"
+msgstr "Validar"
+
+msgid "Vendredi"
+msgstr "Viernes"
+
+msgid "Ville"
+msgstr "Ciudad"
+
+msgid "Visiter le site"
+msgstr "Visitar el sitio"
+
+msgid "Voir la fiche"
+msgstr "Ver ficha"
+
+msgid "Voir le store"
+msgstr "Ver tienda"
+
+msgid "Voir tous les %d avis →"
+msgstr "Ver las %d reseñas →"
+
+msgid "Voir →"
+msgstr "Ver →"
+
+msgid "Vous devez être %s pour accéder à cet espace."
+msgstr "Debes estar %s para acceder a este espacio."
+
+msgid "Vous pouvez revenir à tout moment à la %s pour gérer vos points de vente."
+msgstr "Puedes volver en cualquier momento a la %s para gestionar tus puntos de venta."
+
+msgid "Vérification…"
+msgstr "Comprobando…"
+
+msgid "Zoom par défaut"
+msgstr "Zoom por defecto"
+
+msgid "avis"
+msgstr "reseñas"
+
+msgid "connecté"
+msgstr "con sesión iniciada"
+
+msgid "ex : MAG-001, Paris-Centre…"
+msgstr "ej.: MAG-001, París-Centro…"
+
+msgid "https://… ou choisir via la médiathèque"
+msgstr "https://… o elegir desde la biblioteca multimedia"
+
+msgid "km"
+msgstr "km"
+
+msgid "liste des stores"
+msgstr "lista de tiendas"
+
+msgid "navigateur"
+msgstr "navegador"
+
+msgid "non synchronisé"
+msgstr "no sincronizado"
+
+msgid "serveur"
+msgstr "servidor"
+
+msgid "{count} {entity} trouvé"
+msgstr "{count} {entity} encontrado"
+
+msgid "{count} {entity} trouvés"
+msgstr "{count} {entity} encontrados"
+
+msgid "— Sélectionner —"
+msgstr "— Seleccionar —"
+
+msgid "▶ Synchroniser tous les stores maintenant"
+msgstr "▶ Sincronizar todas las tiendas ahora"
+
+msgid "⚠️ Les appels serveur PHP ne peuvent pas envoyer de Referer : restreindre cette clé par adresse IP du serveur. Cette clé n’est jamais exposée côté navigateur."
+msgstr "⚠️ Las llamadas PHP del servidor no pueden enviar un Referer: restringe esta clave por la dirección IP del servidor. Esta clave nunca se expone en el navegador."
+
+msgid "⚠️ Si cette case est cochée, la suppression du plugin effacera définitivement tous les stores, leurs meta et les réglages. Action irréversible."
+msgstr "⚠️ Si esta casilla está marcada, eliminar el plugin borrará definitivamente todas las tiendas, sus metadatos y los ajustes. Acción irreversible."
+
+msgid "🔒 Restreindre cette clé par referrer HTTP (votre domaine) pour éviter tout détournement."
+msgstr "🔒 Restringe esta clave por referrer HTTP (tu dominio) para evitar cualquier uso indebido."
+
+msgid "%d avis"
+msgid_plural "%d avis"
+msgstr[0] "%d reseña"
+msgstr[1] "%d reseñas"

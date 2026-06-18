@@ -1,0 +1,65 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Claude / AI assistants
+.claude/
+CLAUDE.md
+.cursor/
+.aider*
+
+# Editors / IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Logs
+*.log
+debug.log
+error_log
+
+# Dependencies
+/node_modules/
+/vendor/
+
+# Build / dist
+/build/
+/dist/
+*.min.js.map
+*.min.css.map
+
+# Environment / secrets
+.env
+.env.*
+*.local
+
+# PHP
+composer.lock
+composer.phar
+
+# Package manager
+package-lock.json
+yarn.lock
+
+# Misc
+*.bak
+*.tmp
+*.cache
